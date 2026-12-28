@@ -1,8 +1,10 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=44&pause=1000&color=E62429&center=true&vCenter=true&width=1100&height=130&lines=MARVEL+RIVALS+HACK+2026;ESP+%7C+AIMBOT+%7C+GOD+MODE;DOMINATE+THE+CHRONOVERSE" alt="Marvel Rivals Hack 2026" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3cc98119-7ba3-4d7a-ac51-77e8d1d088fd" />
 
 <br/>
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0d6a1ceb-20a2-496b-9206-bc8e08a0cbba" />
 
 <img src="https://img.shields.io/badge/Status-UNDETECTED-E62429?style=for-the-badge&labelColor=0D0D0D" />
 <img src="https://img.shields.io/badge/Version-v2.0--2026-0D0D0D?style=for-the-badge&labelColor=E62429" />
